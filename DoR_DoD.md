@@ -1,10 +1,10 @@
 # Cafe Management System
-# DOR
+# DoR
 1.The System shall allow to manage cafe details and staff information.
 2. The system shall allow customers to view the food and beverage new.
 3.The system shall allow customers to place orders.
 4.The system shall calculate the total bill automatically.
-5.The system shall manage table bookings and resservations.
+5.The system shall manage table bookings and reservations.
 6.The system shall maintain sales reports and order records.
 
 # DOD
