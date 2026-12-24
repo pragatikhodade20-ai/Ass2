@@ -13,4 +13,4 @@
 3.Customer order placement and order tracking work properly.
 4.Automatic bill generation and payment calculation are completed.
 5.Table booking and reservation functionality is tested successfully.
-6.All modules are integrated, tested
+6.All modules are integrated, tested and working without major errors.
